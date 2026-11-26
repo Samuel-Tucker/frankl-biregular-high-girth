@@ -1,0 +1,38 @@
+{
+  "3": {
+    "d": 3,
+    "q": "3/4",
+    "mono_start_k": 4,
+    "K0": 14,
+    "abs_upper_bound_ppm": 498905,
+    "freq_lower_bound_pct_floor": "50.1095%",
+    "predecessor_fails_strict": true
+  },
+  "4": {
+    "d": 4,
+    "q": "7/8",
+    "mono_start_k": 8,
+    "K0": 39,
+    "abs_upper_bound_ppm": 482596,
+    "freq_lower_bound_pct_floor": "51.7404%",
+    "predecessor_fails_strict": true
+  },
+  "5": {
+    "d": 5,
+    "q": "15/16",
+    "mono_start_k": 16,
+    "K0": 97,
+    "abs_upper_bound_ppm": 488776,
+    "freq_lower_bound_pct_floor": "51.1224%",
+    "predecessor_fails_strict": true
+  },
+  "6": {
+    "d": 6,
+    "q": "31/32",
+    "mono_start_k": 32,
+    "K0": 229,
+    "abs_upper_bound_ppm": 484104,
+    "freq_lower_bound_pct_floor": "51.5896%",
+    "predecessor_fails_strict": true
+  }
+}

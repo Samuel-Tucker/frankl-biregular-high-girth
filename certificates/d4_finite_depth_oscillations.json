@@ -1,0 +1,132 @@
+{
+  "5": {
+    "d": 4,
+    "k": 5,
+    "depth_window": [
+      381,
+      400
+    ],
+    "max_absence_ppm_interval": [
+      589311,
+      589312
+    ],
+    "exceeds_half_in_window": true
+  },
+  "6": {
+    "d": 4,
+    "k": 6,
+    "depth_window": [
+      381,
+      400
+    ],
+    "max_absence_ppm_interval": [
+      639108,
+      639109
+    ],
+    "exceeds_half_in_window": true
+  },
+  "7": {
+    "d": 4,
+    "k": 7,
+    "depth_window": [
+      381,
+      400
+    ],
+    "max_absence_ppm_interval": [
+      658908,
+      658909
+    ],
+    "exceeds_half_in_window": true
+  },
+  "8": {
+    "d": 4,
+    "k": 8,
+    "depth_window": [
+      381,
+      400
+    ],
+    "max_absence_ppm_interval": [
+      669763,
+      669764
+    ],
+    "exceeds_half_in_window": true
+  },
+  "9": {
+    "d": 4,
+    "k": 9,
+    "depth_window": [
+      381,
+      400
+    ],
+    "max_absence_ppm_interval": [
+      664204,
+      664205
+    ],
+    "exceeds_half_in_window": true
+  },
+  "10": {
+    "d": 4,
+    "k": 10,
+    "depth_window": [
+      381,
+      400
+    ],
+    "max_absence_ppm_interval": [
+      637451,
+      637452
+    ],
+    "exceeds_half_in_window": true
+  },
+  "11": {
+    "d": 4,
+    "k": 11,
+    "depth_window": [
+      381,
+      400
+    ],
+    "max_absence_ppm_interval": [
+      617227,
+      617228
+    ],
+    "exceeds_half_in_window": true
+  },
+  "12": {
+    "d": 4,
+    "k": 12,
+    "depth_window": [
+      381,
+      400
+    ],
+    "max_absence_ppm_interval": [
+      581675,
+      581676
+    ],
+    "exceeds_half_in_window": true
+  },
+  "13": {
+    "d": 4,
+    "k": 13,
+    "depth_window": [
+      381,
+      400
+    ],
+    "max_absence_ppm_interval": [
+      541089,
+      541090
+    ],
+    "exceeds_half_in_window": true
+  },
+  "14": {
+    "d": 4,
+    "k": 14,
+    "depth_window": [
+      381,
+      400
+    ],
+    "max_absence_ppm_interval": [
+      476783,
+      476784
+    ],
+    "exceeds_half_in_window": false
+  }
+}
